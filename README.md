@@ -1,0 +1,3 @@
+# Secure Server
+
+Fresh Debian 12/13 VPS bootstrap. Review setup.sh before running. Run `sudo ./setup.sh` from an interactive SSH session. Keep the original SSH session open, import the generated private WireGuard configuration, verify a new VPN SSH session and follow the printed lockdown instructions. All initial Docker port mappings bind to the VPN IP only; Docker ports explicitly published on public interfaces later can bypass UFW. WireGuard is public on UDP 51820. Keep provider recovery console available. Daily maintenance at 03:00 UTC may update containers and reboot the host. Back up data before updates. No credentials are stored in this repository; keys are generated on the VPS. Bash syntax checked, not live deployment tested.
